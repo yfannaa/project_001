@@ -1,2 +1,6 @@
 # project_001
-project pertama saya, choisan ganteng lov
+project pertama saya
+
+Hayfa Nirna Paago
+Nirna
+XII M2
