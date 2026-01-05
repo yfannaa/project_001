@@ -1,6 +1,6 @@
 # project_001
 project pertama saya
 
-Hayfa Nirna Paago
-Nirna
+Hayfa Nirna Paago <br>
+Nirna <br>
 XII M2
